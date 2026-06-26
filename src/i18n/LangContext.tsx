@@ -1,5 +1,7 @@
 import React, { createContext, useContext, useState } from 'react';
-import { Lang, content, Content } from './content';
+import { Lang, content } from './content';
+
+type Content = (typeof content)[Lang];
 
 interface LangContextValue {
   lang: Lang;

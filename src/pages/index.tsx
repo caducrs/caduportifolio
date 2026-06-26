@@ -1,24 +1,20 @@
-import React from "react";
-import { Navbar } from "@/components/Navbar";
-import { Hero } from "@/sections/Hero";
-import { About } from "@/sections/About";
-import { Projects } from "@/sections/Projects";
-import { Skills } from "@/sections/Skills";
-import { Experience } from "@/sections/Experience";
-import { Contact } from "@/sections/Contact";
-import { Footer } from "@/sections/Footer";
+import React from 'react';
+import { Navbar } from '@/components/Navbar';
+import { Hero } from '@/sections/Hero';
+import { NeuralMap } from '@/sections/NeuralMap';
+import { Work } from '@/sections/Work';
+import { ProjectsContact } from '@/sections/ProjectsContact';
+import { Footer } from '@/sections/Footer';
 
 export default function Index() {
   return (
-    <div className="min-h-screen bg-background text-foreground flex flex-col font-sans selection:bg-primary/30">
+    <div className="min-h-screen bg-background text-foreground flex flex-col selection:bg-[hsl(211_100%_50%/0.25)]">
       <Navbar />
       <main className="flex-grow">
         <Hero />
-        <About />
-        <Projects />
-        <Skills />
-        <Experience />
-        <Contact />
+        <NeuralMap />
+        <Work />
+        <ProjectsContact />
       </main>
       <Footer />
     </div>

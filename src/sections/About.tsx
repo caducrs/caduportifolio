@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 export function About() {
   return (
-    <section id="about" className="py-24 md:py-32 relative">
+    <section id="journey" className="py-24 md:py-32 relative">
       <div className="container mx-auto px-4 md:px-6">
         <motion.div 
           className="mb-12 md:mb-16"
