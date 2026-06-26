@@ -123,7 +123,7 @@
 
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
-  --app-font-mono: Menlo, monospace;
+  --app-font-mono: 'JetBrains Mono', Menlo, monospace;
   --radius: 0.5rem;
   
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.05);
